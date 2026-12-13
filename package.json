@@ -1,0 +1,15 @@
+{
+  "name": "mona-course-coffee",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MONA — кофейня с предзаказом и самовывозом",
+  "scripts": {
+    "setup:env": "node scripts/setup-env.js",
+    "db:init": "node scripts/init-db.js",
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "test:integration": "node --test tests/api.integration.js"
+  },
+  "dependencies": {"bcryptjs":"^2.4.3","express":"^4.19.2","jsonwebtoken":"^9.0.2","pg":"^8.12.0"},
+  "engines": {"node": ">=22"}
+}
