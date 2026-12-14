@@ -2,6 +2,8 @@
 
 **[Открыть демо MONA](https://jexwd-146-103-38-81.run.pinggy-free.link)**
 
+[<img src="docs/mona-demo-qr.png" width="220" alt="QR-код для демо MONA">](https://jexwd-146-103-38-81.run.pinggy-free.link)
+
 Админка
 Email: admin@mona.local
 Пароль: y1pvULFOenIE9_Ro
