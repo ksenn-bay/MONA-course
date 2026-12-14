@@ -1,6 +1,6 @@
 # MONA
 
-**[Открыть демо MONA](https://fpmeh-146-103-38-81.free.pinggy.net)**
+**[Открыть демо MONA](https://jexwd-146-103-38-81.run.pinggy-free.link)**
 
 Демо доступно, пока работает туннель Pinggy.
 
